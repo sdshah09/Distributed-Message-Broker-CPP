@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/build/cmake_install.cmake",
+		"/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/build/server/cmake_install.cmake",
+		"/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/build/client/cmake_install.cmake",
+		"/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/build/benchmark/cmake_install.cmake",
+		"/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/build/test/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

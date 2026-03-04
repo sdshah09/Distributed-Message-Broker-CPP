@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/publisher.dir/publisher_main.cpp.o CMakeFiles/publisher.dir/broker_client.cpp.o -o publisher

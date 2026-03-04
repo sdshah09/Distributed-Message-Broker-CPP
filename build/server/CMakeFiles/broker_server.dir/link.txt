@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/broker_server.dir/main.cpp.o CMakeFiles/broker_server.dir/message_broker.cpp.o CMakeFiles/broker_server.dir/client_session.cpp.o -o broker_server

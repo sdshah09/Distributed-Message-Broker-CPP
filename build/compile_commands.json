@@ -1,0 +1,104 @@
+[
+{
+  "directory": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/build/server",
+  "command": "/usr/bin/c++  -I/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP -std=gnu++17 -arch arm64 -o CMakeFiles/broker_server.dir/main.cpp.o -c /Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/server/main.cpp",
+  "file": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/server/main.cpp",
+  "output": "server/CMakeFiles/broker_server.dir/main.cpp.o"
+},
+{
+  "directory": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/build/server",
+  "command": "/usr/bin/c++  -I/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP -std=gnu++17 -arch arm64 -o CMakeFiles/broker_server.dir/message_broker.cpp.o -c /Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/server/message_broker.cpp",
+  "file": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/server/message_broker.cpp",
+  "output": "server/CMakeFiles/broker_server.dir/message_broker.cpp.o"
+},
+{
+  "directory": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/build/server",
+  "command": "/usr/bin/c++  -I/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP -std=gnu++17 -arch arm64 -o CMakeFiles/broker_server.dir/client_session.cpp.o -c /Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/server/client_session.cpp",
+  "file": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/server/client_session.cpp",
+  "output": "server/CMakeFiles/broker_server.dir/client_session.cpp.o"
+},
+{
+  "directory": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/build/client",
+  "command": "/usr/bin/c++  -I/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP -std=gnu++17 -arch arm64 -o CMakeFiles/publisher.dir/publisher_main.cpp.o -c /Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/client/publisher_main.cpp",
+  "file": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/client/publisher_main.cpp",
+  "output": "client/CMakeFiles/publisher.dir/publisher_main.cpp.o"
+},
+{
+  "directory": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/build/client",
+  "command": "/usr/bin/c++  -I/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP -std=gnu++17 -arch arm64 -o CMakeFiles/publisher.dir/broker_client.cpp.o -c /Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/client/broker_client.cpp",
+  "file": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/client/broker_client.cpp",
+  "output": "client/CMakeFiles/publisher.dir/broker_client.cpp.o"
+},
+{
+  "directory": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/build/client",
+  "command": "/usr/bin/c++  -I/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP -std=gnu++17 -arch arm64 -o CMakeFiles/subscriber.dir/subscriber_main.cpp.o -c /Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/client/subscriber_main.cpp",
+  "file": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/client/subscriber_main.cpp",
+  "output": "client/CMakeFiles/subscriber.dir/subscriber_main.cpp.o"
+},
+{
+  "directory": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/build/client",
+  "command": "/usr/bin/c++  -I/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP -std=gnu++17 -arch arm64 -o CMakeFiles/subscriber.dir/broker_client.cpp.o -c /Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/client/broker_client.cpp",
+  "file": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/client/broker_client.cpp",
+  "output": "client/CMakeFiles/subscriber.dir/broker_client.cpp.o"
+},
+{
+  "directory": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/build/benchmark",
+  "command": "/usr/bin/c++  -I/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP -std=gnu++17 -arch arm64 -o CMakeFiles/benchmark_create_topic.dir/benchmark_create_topic.cpp.o -c /Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/benchmark/benchmark_create_topic.cpp",
+  "file": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/benchmark/benchmark_create_topic.cpp",
+  "output": "benchmark/CMakeFiles/benchmark_create_topic.dir/benchmark_create_topic.cpp.o"
+},
+{
+  "directory": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/build/benchmark",
+  "command": "/usr/bin/c++  -I/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP -std=gnu++17 -arch arm64 -o CMakeFiles/benchmark_create_topic.dir/__/client/broker_client.cpp.o -c /Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/client/broker_client.cpp",
+  "file": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/client/broker_client.cpp",
+  "output": "benchmark/CMakeFiles/benchmark_create_topic.dir/__/client/broker_client.cpp.o"
+},
+{
+  "directory": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/build/benchmark",
+  "command": "/usr/bin/c++  -I/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP -std=gnu++17 -arch arm64 -o CMakeFiles/benchmark_send.dir/benchmark_send.cpp.o -c /Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/benchmark/benchmark_send.cpp",
+  "file": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/benchmark/benchmark_send.cpp",
+  "output": "benchmark/CMakeFiles/benchmark_send.dir/benchmark_send.cpp.o"
+},
+{
+  "directory": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/build/benchmark",
+  "command": "/usr/bin/c++  -I/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP -std=gnu++17 -arch arm64 -o CMakeFiles/benchmark_send.dir/__/client/broker_client.cpp.o -c /Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/client/broker_client.cpp",
+  "file": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/client/broker_client.cpp",
+  "output": "benchmark/CMakeFiles/benchmark_send.dir/__/client/broker_client.cpp.o"
+},
+{
+  "directory": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/build/benchmark",
+  "command": "/usr/bin/c++  -I/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP -std=gnu++17 -arch arm64 -o CMakeFiles/benchmark_subscribe.dir/benchmark_subscribe.cpp.o -c /Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/benchmark/benchmark_subscribe.cpp",
+  "file": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/benchmark/benchmark_subscribe.cpp",
+  "output": "benchmark/CMakeFiles/benchmark_subscribe.dir/benchmark_subscribe.cpp.o"
+},
+{
+  "directory": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/build/benchmark",
+  "command": "/usr/bin/c++  -I/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP -std=gnu++17 -arch arm64 -o CMakeFiles/benchmark_subscribe.dir/__/client/broker_client.cpp.o -c /Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/client/broker_client.cpp",
+  "file": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/client/broker_client.cpp",
+  "output": "benchmark/CMakeFiles/benchmark_subscribe.dir/__/client/broker_client.cpp.o"
+},
+{
+  "directory": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/build/benchmark",
+  "command": "/usr/bin/c++  -I/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP -std=gnu++17 -arch arm64 -o CMakeFiles/benchmark_pull.dir/benchmark_pull.cpp.o -c /Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/benchmark/benchmark_pull.cpp",
+  "file": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/benchmark/benchmark_pull.cpp",
+  "output": "benchmark/CMakeFiles/benchmark_pull.dir/benchmark_pull.cpp.o"
+},
+{
+  "directory": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/build/benchmark",
+  "command": "/usr/bin/c++  -I/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP -std=gnu++17 -arch arm64 -o CMakeFiles/benchmark_pull.dir/__/client/broker_client.cpp.o -c /Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/client/broker_client.cpp",
+  "file": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/client/broker_client.cpp",
+  "output": "benchmark/CMakeFiles/benchmark_pull.dir/__/client/broker_client.cpp.o"
+},
+{
+  "directory": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/build/test",
+  "command": "/usr/bin/c++  -I/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP -std=gnu++17 -arch arm64 -o CMakeFiles/ping_pong_test.dir/ping_pong_test.cpp.o -c /Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/test/ping_pong_test.cpp",
+  "file": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/test/ping_pong_test.cpp",
+  "output": "test/CMakeFiles/ping_pong_test.dir/ping_pong_test.cpp.o"
+},
+{
+  "directory": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/build/test",
+  "command": "/usr/bin/c++  -I/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP -std=gnu++17 -arch arm64 -o CMakeFiles/ping_pong_test.dir/__/client/broker_client.cpp.o -c /Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/client/broker_client.cpp",
+  "file": "/Users/shaswatshah/Desktop/projects/Distributed-Message-Broker-System-CPP/client/broker_client.cpp",
+  "output": "test/CMakeFiles/ping_pong_test.dir/__/client/broker_client.cpp.o"
+}
+]

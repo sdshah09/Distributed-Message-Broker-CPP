@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/ping_pong_test.dir/ping_pong_test.cpp.o CMakeFiles/ping_pong_test.dir/__/client/broker_client.cpp.o -o ping_pong_test
